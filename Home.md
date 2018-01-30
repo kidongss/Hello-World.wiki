@@ -6,7 +6,7 @@
 
 > 여기는 인용문입니다
 
-'''
+```
 public class HelloWorld {
 	public static void main(String[] orgs) {
 		System.out.println("Hello Javajigijigi");
@@ -14,4 +14,4 @@ public class HelloWorld {
 	}
 	
 } 
-'''
+```
